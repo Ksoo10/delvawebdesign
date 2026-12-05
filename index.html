@@ -2,554 +2,990 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta
-      name="description"
-      content="Small Business Web Designer located in Newark,Delaware"
-    />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Delva Web Design</title>
-    <link rel="stylesheet" href="main_file.css" />
-    <link
-      rel="preload"
-      href="lora-v37-latin/lora-v37-latin-regular.woff2 "
-      as="font"
-      type="font/woff2"
-      crossorigin
-    />
-    <link
-      rel="preload"
-      href="poppins-v24-latin/poppins-v24-latin-700.woff2 "
-      as="font"
-      type="font/woff2"
-      crossorigin
-    />
+    <meta name="description" content="Page description goes here." />
+    <title>Page Title | Brand Name</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <header>
-      <nav>
-        <button
-          class="menu-toggle"
-          aria-label="Toggle Menu"
-          aria-expanded="false"
-        >
-          ☰
-        </button>
-       <ul class="nav-links">
-           <li class="menu-links">
-            <a href="#hero">Home</a>
-          </li>
-          <li class="menu-links">
-            <a href="#service">Services</a>
-          </li>
-          <li class="menu-links">
-            <a href="#detail">About Us</a>
-          </li>
-        </ul>
+      <nav class="site__navigation">
+        <div class="nav-wrapper">
+          <a href="index.html" class="logo-title">Delva Web Design</a>
+          <button
+            class="menu-toggle"
+            aria-label="Toggle Menu"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+          <ul class="nav-links">
+            <li class="menu-links"><a href="index.html">Home</a></li>
+            <li class="menu-links"><a href="#services">Services</a></li>
+            <li class="menu-links"><a href="#about">About</a></li>
+            <li class="menu-links"><a href="#portfolio">Portfolio</a></li>
+            <li class="menu-links"><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
       </nav>
     </header>
-    <main>
-      <section id="hero">
-        <div class="container-fluid-flex">
-          <div class="hero-wrapper">
-            <h1 class="hero-title">Small Business Web Designer</h1>
-            <p class="hero-text">
-              Hand-coded websites built to increase your small business online
-              presence.
-            </p>
-            <div class="btn-group">
-              <a href="#service" class="primary-btn">View Pricing</a>
-              <a href="#contact" class="secondary-btn">Get Started</a>
-            </div>
-          </div>
-          <div class="cs-picture">
-            <picture>
-              <source
-                media="(max-width: 650px)"
-                srcset="assets/hero-image.webp"
-              />
-              <source
-                media="(min-width: 649px)"
-                srcset="assets/heroimagemobile.webp"
-              />
-              <img
-                src="assets/heroimagemobile.webp"
-                alt="Delva logo"
-                loading="eager"
-                decoding="async"
-                width="600"
-                height="600"
-                class="cs-picture"
-              />
-            </picture>
-          </div>
-        </div>
-      </section>
-      <section id="detail" class="bg-dark">
-        <div class="wave-container">
-          <svg
-            data-name="Layer 1"
-            xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 1200 120"
-            preserveAspectRatio="none"
-          >
-            <path
-              d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"
-              class="shape-fill d-none"
-            ></path>
-          </svg>
-        </div>
-        <div class="container">
-          <div class="grid-row">
-            <div class="grid-item">
-              <div class="wrapper-md">
-                <div class="wrapper-sm">
-                  <h2 class="tx-light">
-                    Websites Built for Real-World Service Businesses
-                  </h2>
-                  <p class="tx-white">
-                    We build websites for service-based small businesses across
-                    Delaware that rely on local trust and steady inquiries. That
-                    includes contractors, electricians, plumbers, landscapers,
-                    cleaners, barbers, salons, and other local businesses that
-                    need a dependable Delaware web design presence to help
-                    customers feel confident reaching out.
-                  </p>
-                  <p class="tx-white">
-                    Many small business owners know they need a website, but
-                    they don’t want the process to feel overwhelming. Delva Web
-                    Design keeps small business web design straightforward with
-                    clear communication, practical design, and a process built
-                    around what your business actually needs so you can launch a
-                    clean, professional local business website that supports
-                    your goals and makes life easier.
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div class="grid-item">
-              <div class="wrapper-sm">
-                <picture class="cs-picture">
-                  <source
-                    media="(max-width: 650px)"
-                    srcset="assets/storefront.webp"
-                  />
-                  <source
-                    media="(min-width: 649px)"
-                    srcset="assets/storefrontmobile.webp"
-                  />
-                  <img
-                    src="assets/storefront.webp"
-                    alt="Delva logo"
-                    loading="lazy"
-                    decoding="async"
-                    width="600"
-                    height="600"
-                    class="border-rad cs-picture"
-                  />
-                </picture>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section id="service" class="bg-light">
-        <div class="wave-container">
-          <svg
-            data-name="Layer 1"
-            xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 1200 120"
-            preserveAspectRatio="none"
-          >
-            <path
-              d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"
-              class="shape-fill"
-            ></path>
-          </svg>
-        </div>
-        <div class="container-fluid">
-          <div class="dwd-wrapper">
-            <span class="dwd-topper"
-              >Websites Starting at $300 No Surprises, No Fluff</span
-            >
-            <h2 class="dwd-title">Simple & Transparent Pricing</h2>
-            <p class="dwd-text">
-              Every package includes custom design, hand-coded development,
-              hosting setup, on-page SEO, and a contact form built to capture
-              leads. Pick the package that fits where your business is right now
-            </p>
-          </div>
-          <div class="cardGrid">
-            <div class="cardWrapper">
-              <div class="card-base">
-                <div class="wrapper-sm">
-                  <h2 class="card-title">Starter</h2>
-                  <h3 class="card-pricing fs-lg">$300</h3>
-                  <i>Get online fast with a high‑converting one‑page site</i>
-                </div>
-                <ul>
-                  <li>Landing Page Setup</li>
-                  <li>Design & Development</li>
-                  <li>Web Hosting & Domain Setup</li>
-                  <li>Technical SEO + basic on‑page SEO</li>
-                  <li>Contact form setup</li>
-                </ul>
-                <a href="#contact" class="link-btn">Get Started</a>
-              </div>
-              <div class="card-feature card-base">
-                <div class="wrapper-sm">
-                  <h2 class="card-title">Growth</h2>
-                  <h3 class="card-pricing">$500</h3>
-                  <i class="fs-small"
-                    >A complete website built to turn visitors into
-                    customers.</i
+    <main class="surface">
+      <section id="about" class="two__column">
+        <div class="container__flex">
+          <div class="standard__block">
+            <div class="wrapper__start">
+              <h1 class="primary__color">
+                Websites that bring in leads without the DIY hassle.
+              </h1>
+              <p>
+                Custom mobile first websites for service businesses, trades, and
+                solo entrepreneurs without page builder bloat or agency
+                overhead.
+              </p>
+              <div class="btn-group">
+                <a href="index.html" class="button primary__button"
+                  >Free Website Consulation</a
+                >
+                <a href="#booking" class="button secondary__button"
+                  >View Our Portfolio
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="40"
+                    height="40"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#ffffffff"
+                    stroke-width="1.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-move-right preview-icon"
                   >
-                </div>
-                <ul>
-                  <li>3‑Page Website Setup</li>
-                  <li>Custom Design & Development</li>
-                  <li>Web Hosting & Domain Setup</li>
-                  <li>Google Business Profile Optimization</li>
-                  <li>Foundation Copywriting</li>
-                  <li>Contact Form Setup</li>
-                  <li>Monthly Edits Included</li>
-                </ul>
-                <a href="#contact" class="link-btn">Explore More</a>
-              </div>
-              <div class="card-base">
-                <div class="wrapper-sm">
-                  <h2 class="card-title">Scale</h2>
-                  <h3 class="card-pricing">$700</h3>
-                  <i class="fs-small"
-                    >A full-featured site with integrations and room to grow.</i
-                  >
-                </div>
-                <ul>
-                  <li>5‑Page Website Setup</li>
-                  <li>Custom Design & Development</li>
-                  <li>Web Hosting & Domain Setup</li>
-                  <li>Google Business Profile Optimization</li>
-                  <li>Business Email Setup</li>
-                  <li>Foundation Copywriting</li>
-                  <li>Web Integrations</li>
-                  <li>Monthly Edits Included</li>
-                  <li>Flexible expansion: $50 per additional page</li>
-                </ul>
-                <a href="#contact" class="link-btn">Get Started</a>
+                    <path d="m18 8 4 4-4 4" />
+                    <path d="M2 12h20" /></svg
+                ></a>
               </div>
             </div>
           </div>
-        </div>
-      </section>
-      <section id="process">
-        <div class="custom-shape-divider-top-primary">
           <svg
-            data-name="Layer 1"
             xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 1200 120"
-            preserveAspectRatio="none"
+            width="600"
+            height="300"
+            viewBox="0 0 960 816.934"
           >
+            <g transform="translate(308.9 118.983)">
+              <path
+                fill="#090814"
+                d="M275.357 565.236C123.524 565.236 0 441.711 0 289.879S123.526 14.521 275.357 14.521a278 278 0 0 1 47.92 4.155 1.521 1.521 0 1 1-.559 2.991 275 275 0 0 0-47.361-4.1c-150.155 0-272.315 122.159-272.315 272.315s122.16 272.315 272.315 272.315 272.315-122.159 272.315-272.315a271.63 271.63 0 0 0-71.038-183.423 1.522 1.522 0 1 1 2.249-2.05 274.66 274.66 0 0 1 71.832 185.473c0 151.829-123.525 275.354-275.358 275.354"
+              />
+              <g transform="translate(342.29)">
+                <circle cx="54.48" cy="54.48" r="54.48" fill="#2d3d8b" />
+                <path
+                  fill="#fff"
+                  d="M47.049 82.834a6.06 6.06 0 0 1-4.848-2.425L27.338 60.592a6.062 6.062 0 0 1 9.7-7.272l9.724 12.964 24.974-37.461a6.06 6.06 0 0 1 10.085 6.723L52.095 80.135a6.06 6.06 0 0 1-4.874 2.7Z"
+                />
+              </g>
+              <circle
+                cx="2.363"
+                cy="2.363"
+                r="2.363"
+                fill="#fff"
+                transform="translate(508.08 278.003)"
+              />
+            </g>
+            <g transform="rotate(-24 293.235 -508.995)">
+              <path
+                fill="#090814"
+                d="M185.055 87.952h-2.041v-55.71A32.287 32.287 0 0 0 150.684 0H32.331A32.287 32.287 0 0 0 0 32.242v305.626a32.287 32.287 0 0 0 32.331 32.242h118.353a32.287 32.287 0 0 0 32.331-32.243v-210.26h2.04Z"
+              />
+              <path
+                fill="#fff"
+                d="M152.01 8.389h-15.453a11.41 11.41 0 0 1-1.1 10.7 11.48 11.48 0 0 1-9.523 5.059H58.107a11.48 11.48 0 0 1-9.523-5.059 11.41 11.41 0 0 1-1.101-10.7H33.05A24.115 24.115 0 0 0 8.899 32.467v305.18a24.115 24.115 0 0 0 24.151 24.078h118.955a24.115 24.115 0 0 0 24.151-24.078V32.468A24.115 24.115 0 0 0 152.01 8.389"
+              />
+              <circle
+                cx="22.527"
+                cy="22.527"
+                r="22.527"
+                fill="#2d3d8b"
+                transform="translate(70.007 53.502)"
+              />
+              <path
+                fill="#e6e6e6"
+                d="M42.435 128.151h99.93a5.552 5.552 0 1 1 0 11.1h-99.93a5.552 5.552 0 0 1 0-11.1M60.94 154.059h62.918a5.552 5.552 0 1 1 0 11.1H60.94a5.552 5.552 0 0 1 0-11.1M42.435 179.966h99.93a5.552 5.552 0 1 1 0 11.1h-99.93a5.552 5.552 0 0 1 0-11.1M60.94 205.874h62.918a5.552 5.552 0 1 1 0 11.1H60.94a5.552 5.552 0 0 1 0-11.1M60.94 231.782h62.918a5.552 5.552 0 1 1 0 11.1H60.94a5.552 5.552 0 0 1 0-11.1"
+              />
+              <path
+                fill="#2d3d8b"
+                d="M110.903 317.37h29.611a7.4 7.4 0 1 1 0 14.8h-29.611a7.4 7.4 0 0 1 0-14.8"
+              />
+            </g>
+            <g transform="rotate(20 -575.034 2053.063)">
+              <path
+                fill="#090814"
+                d="M287.656 415.016H23.606C10.574 415 .013 404.813 0 392.24V22.776C.013 10.2 10.574.013 23.606 0h264.05c13.032.013 23.593 10.2 23.606 22.776V392.24c-.013 12.573-10.574 22.763-23.606 22.776"
+              />
+              <path
+                fill="#fff"
+                d="M288.119 400.484H23.142a7.16 7.16 0 0 1-7.277-7.021V21.552a7.16 7.16 0 0 1 7.277-7.021h264.977a7.16 7.16 0 0 1 7.28 7.021v371.911a7.16 7.16 0 0 1-7.28 7.021"
+              />
+              <ellipse
+                cx="2.008"
+                cy="1.937"
+                fill="#fff"
+                rx="2.008"
+                ry="1.937"
+                transform="translate(152.619 5.038)"
+              />
+              <path
+                fill="#2d3d8b"
+                d="M154.075 62.252a31.126 31.126 0 1 1-31.126 31.126 31.126 31.126 0 0 1 31.126-31.126"
+              />
+              <g fill="#e6e6e6">
+                <path
+                  d="M99.604 168.081h112.054a6.225 6.225 0 0 1 0 12.45H99.604a6.225 6.225 0 1 1 0-12.45M120.355 197.132h70.553a6.225 6.225 0 1 1 0 12.45h-70.553a6.225 6.225 0 1 1 0-12.45M99.604 226.183h112.054a6.225 6.225 0 0 1 0 12.45H99.604a6.225 6.225 0 1 1 0-12.45M120.355 255.234h70.553a6.225 6.225 0 1 1 0 12.45h-70.553a6.225 6.225 0 1 1 0-12.45M120.355 284.285h70.553a6.225 6.225 0 1 1 0 12.45h-70.553a6.225 6.225 0 1 1 0-12.45"
+                />
+              </g>
+              <path
+                fill="#2d3d8b"
+                d="M218.921 339.794h29.051a6.225 6.225 0 1 1 0 12.45h-29.051a6.225 6.225 0 1 1 0-12.45"
+              />
+            </g>
             <path
-              d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"
-              class="shape-fill"
-            ></path>
+              fill="#ccc"
+              d="M100.429 815.717c0 .674.37 1.216.83 1.216h413.73c.464 0 .83-.541.83-1.216s-.37-1.216-.83-1.216h-413.73c-.46.001-.83.542-.83 1.216"
+            />
+            <path
+              fill="#b6b3c5"
+              d="M235.946 811.708h14.772v2.606h-14.772zM366.717 812.143h14.772v2.606h-14.772z"
+            />
+            <path
+              fill="#d6d6e3"
+              d="M329.899 695.706a21.285 21.285 0 0 1-42 0h-53.727v116.435h149.454V695.706Z"
+            />
+            <path
+              fill="#090814"
+              d="M234.607 802.917H384.06v4.053H234.607zM609.466 698.75H8.332A8.34 8.34 0 0 1 0 690.418V347.352a8.34 8.34 0 0 1 8.332-8.333h601.134a8.34 8.34 0 0 1 8.332 8.332v343.067a8.34 8.34 0 0 1-8.332 8.332"
+            />
+            <path fill="#fff" d="M13.997 352.138h588.255v331.925H13.997z" />
+            <path
+              fill="#2d3d8b"
+              d="M128.193 471.601a46.335 46.335 0 1 1-46.335 46.335 46.335 46.335 0 0 1 46.335-46.335"
+            />
+            <path
+              fill="#e6e6e6"
+              d="M276.465 422.177H443.27a9.267 9.267 0 1 1 0 18.534H276.465a9.267 9.267 0 0 1 0-18.534M307.354 465.423H412.38a9.267 9.267 0 1 1 0 18.534H307.354a9.267 9.267 0 0 1 0-18.534M276.465 508.668H443.27a9.267 9.267 0 1 1 0 18.534H276.465a9.267 9.267 0 0 1 0-18.534M307.354 551.914H412.38a9.267 9.267 0 1 1 0 18.534H307.354a9.267 9.267 0 0 1 0-18.534M307.354 595.16H412.38a9.267 9.267 0 1 1 0 18.534H307.354a9.267 9.267 0 0 1 0-18.534"
+            />
+            <path
+              fill="#2d3d8b"
+              d="M481.11 643.812h43.246a9.267 9.267 0 1 1 0 18.534H481.11a9.267 9.267 0 0 1 0-18.534"
+            />
           </svg>
         </div>
-        <div class="container-fluid">
-          <div class="wrapper-sm flex_centerbox">
-            <h3 class="fs-large">What to Expect</h3>
-            <p class="center">
-              A clear process for Delaware businesses that want a better
-              website.
-            </p>
-          </div>
-          <div class="wrapper-md-flex">
-            <div class="dwd-item">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                class="shape-fill"
-                xml:space="preserve"
-                width="30px"
-                height="30px"
-                viewBox="0 0 64 64"
-              >
-                <g>
-                  <path
-                    class="shape-fill"
-                    d="M62.242 53.757 51.578 43.093A27.86 27.86 0 0 0 56 28C56 12.536 43.464 0 28 0S0 12.536 0 28s12.536 28 28 28c5.56 0 10.736-1.627 15.093-4.422l10.664 10.664c2.344 2.344 6.142 2.344 8.485 0s2.344-6.141 0-8.485M28 54C13.641 54 2 42.359 2 28S13.641 2 28 2s26 11.641 26 26-11.641 26-26 26m32.828 6.828a4 4 0 0 1-5.656 0L44.769 50.425a28.2 28.2 0 0 0 5.657-5.656l10.402 10.402a4 4 0 0 1 0 5.657"
-                  />
-                  <path
-                    d="M28 4C14.745 4 4 14.745 4 28s10.745 24 24 24 24-10.745 24-24S41.255 4 28 4m0 46C15.85 50 6 40.15 6 28S15.85 6 28 6s22 9.85 22 22-9.85 22-22 22"
-                  />
-                  <path
-                    d="M28 11a1 1 0 1 0 0 2c8.284 0 15 6.716 15 15a1 1 0 1 0 2 0c0-9.389-7.611-17-17-17"
-                  />
-                </g>
-              </svg>
-              <h3>Discovery</h3>
-
-              <p>
-                We start by getting to know your business, your goals, and what
-                you want your website to do for you
-              </p>
-            </div>
-            <div class="dwd-item">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                xml:space="preserve"
-                width="30px"
-                height="30px"
-                viewBox="0 0 64 64"
-              >
-                <g>
-                  <path
-                    class="shape-fill"
-                    d="M60 0H4C1.789 0 0 1.789 0 4v8c0 2.211 1.789 4 4 4v44c0 2.211 1.789 4 4 4h48c2.211 0 4-1.789 4-4V16c2.211 0 4-1.789 4-4V4c0-2.211-1.789-4-4-4m-2 50.587L46.586 62H17.414L6 50.587V16h52zM6 60v-6.586L14.586 62H8a2 2 0 0 1-2-2m50 2h-6.586L58 53.414V60a2 2 0 0 1-2 2m6-50a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h56a2 2 0 0 1 2 2z"
-                  />
-                  <path
-                    class="shape-fill"
-                    d="M21 32h22a3 3 0 0 0 0-6H21a3 3 0 0 0 0 6m0-4h22a1 1 0 1 1 0 2H21a1 1 0 1 1 0-2"
-                  />
-                </g>
-              </svg>
-              <h3>Content Collection</h3>
-              <p>
-                We gather your services, photos, and contact details so
-                everything stays organized and the project keeps moving
-              </p>
-            </div>
-            <div class="dwd-item">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                xml:space="preserve"
-                width="30px"
-                height="30px"
-                viewBox="0 0 64 64"
-              >
-                <path
-                  class="shape-fill"
-                  d="M32 0c-8.477 0-16.178 3.302-21.903 8.683L9 7.586V5a1 1 0 0 0-.124-.457.43.43 0 0 0-.129-.211L4.708.293h-.001A1 1 0 0 0 3 1v2H1a1 1 0 0 0-.707 1.707v.001l3.999 3.998.002.002.04.04c.08.08.147.115.21.129A1 1 0 0 0 5 9h2.586l1.097 1.097C3.302 15.822 0 23.523 0 32c0 17.673 14.327 32 32 32s32-14.327 32-32S49.673 0 32 0M7 7H5.415L3.418 5.004 5 5l.012-1.574L7 5.414zm25 55C15.432 62 2 48.568 2 32c0-7.924 3.078-15.127 8.097-20.489l2.828 2.828A25.9 25.9 0 0 0 6 32c0 14.359 11.641 26 26 26s26-11.641 26-26S46.359 6 32 6a25.9 25.9 0 0 0-17.661 6.925l-2.828-2.828C16.874 5.078 24.075 2 32 2c16.568 0 30 13.432 30 30S48.568 62 32 62M17.185 18.599C13.973 22.146 12 26.837 12 32c0 11.046 8.954 20 20 20s20-8.954 20-20-8.954-20-20-20c-5.163 0-9.854 1.973-13.401 5.185l-2.846-2.845A23.9 23.9 0 0 1 32 8c13.255 0 24 10.745 24 24S45.255 56 32 56 8 45.255 8 32a23.9 23.9 0 0 1 6.339-16.246zm4.242 4.242A13.94 13.94 0 0 0 18 32c0 7.732 6.268 14 14 14s14-6.268 14-14-6.268-14-14-14a13.94 13.94 0 0 0-9.159 3.427l-2.828-2.828C23.197 15.748 27.39 14 32 14c9.941 0 18 8.059 18 18s-8.059 18-18 18-18-8.059-18-18c0-4.61 1.748-8.803 4.599-11.987zm4.259 4.259A7.96 7.96 0 0 0 24 32a8 8 0 1 0 8-8 7.96 7.96 0 0 0-4.9 1.686l-2.844-2.844A11.94 11.94 0 0 1 32 20c6.627 0 12 5.373 12 12s-5.373 12-12 12-12-5.373-12-12c0-2.953 1.072-5.653 2.842-7.744zm5.607 5.607a.999.999 0 1 0 1.414-1.414l-4.18-4.18A5.97 5.97 0 0 1 32 26a6 6 0 0 1 0 12 6 6 0 0 1-6-6 5.97 5.97 0 0 1 1.113-3.473z"
-                />
-              </svg>
-              <h3>Planning</h3>
-              <p>
-                We map out the structure of your site so visitors can quickly
-                understand what you do and how to reach you
-              </p>
-            </div>
-            <div class="dwd-item">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="30px"
-                height="30px"
-                viewBox="0 0 1920 1920"
-              >
-                <path
-                  fill-rule="evenodd"
-                  class="shape-fill"
-                  d="M517.257 1127.343c72.733 0 148.871 36.586 221.274 107.45 87.455 110.418 114.922 204.135 81.632 278.296-72.733 162.274-412.664 234.897-618.666 259.178 34.609-82.62 75.15-216.88 75.15-394.645 0-97.123 66.47-195.455 157.88-233.689 26.698-11.097 54.494-16.59 82.73-16.59m229.404-167.109c54.055 28.895 106.462 65.371 155.133 113.494l13.844 15.6c28.016 35.378 50.649 69.987 70.425 104.155-29.554 26.259-59.878 52.737-90.75 79.545-18.898-35.488-43.069-71.964-72.843-109.319l-4.285-4.834c-48.342-47.683-99.43-83.39-151.727-107.011 26.368-30.653 53.066-61.196 80.203-91.63m1046.49-803.133c7.801 7.8 18.129 21.754 16.92 52.187-6.043 155.683-284.338 494.405-740.509 909.266-19.995-32.302-41.969-64.822-67.788-97.453l-22.523-25.27c-49.22-48.671-101.408-88.883-156.012-121.074 350.588-385.855 728.203-734.356 910.254-741.828 30.983-.109 44.497 9.01 59.658 24.172m126.678 56.472c2.087-53.615-14.832-99.98-56.142-141.29-34.28-34.279-81.962-51.198-134.588-49.11-304.554 12.414-912.232 683.377-1179.54 996.17-53.616-5.383-106.682 2.088-157.441 23.402-132.61 55.263-225.339 193.038-225.339 334.877 0 268.517-103.935 425.737-104.923 427.275L0 1896.747l110.307-6.153c69.217-3.735 681.29-45.375 810.165-332.46 24.39-54.604 29.225-113.163 15.93-175.239 374.32-321.802 972.11-879.71 983.427-1169.322"
-                />
-              </svg>
-              <h3>Design & Build</h3>
-              <p>
-                We create a clean, mobile-friendly website that looks great,
-                loads fast, and feels easy to use on any device
-              </p>
-            </div>
-            <div class="dwd-item">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                xml:space="preserve"
-                width="30px"
-                height="30px"
-                viewBox="0 0 64 64"
-              >
-                <g>
-                  <path
-                    class="shape-fill"
-                    d="m63.029 42.285-15.054-9.032-.001.013c.01-.422.026-.839.026-1.266C48 15.974 40.308 5.135 33.109.336a2 2 0 0 0-2.218 0C23.692 5.135 16 15.974 16 32c0 .427.016.844.025 1.266l-.001-.013L.971 42.285A2 2 0 0 0 0 44v6a2 2 0 0 0 2 2h17.188c.516 1.627.904 2.617.954 2.742A2 2 0 0 0 22 56h5c0 4.785 2.585 8 5 8 2.396 0 4.961-3.166 5-7.891q.003-.054.003-.109H42a2 2 0 0 0 1.857-1.258c.05-.125.438-1.115.954-2.742H62a2 2 0 0 0 2-2v-6c0-.703-.368-1.354-.971-1.715M32 2c6 4 14 14 14 30 0 4.401-.539 8.531-1.221 12H19.221C18.539 40.531 18 36.401 18 32c0-16 8-26 14-30M2 44l14.117-8.471A68 68 0 0 0 17.589 46H2zm0 6v-2h16.059c.182.728.362 1.396.54 2.022L18.592 50zm30 12c-1 0-3-2-3-6h6c0 4-2 6-3 6m10-8H22s-1.254-3.136-2.357-8h24.715C43.254 50.864 42 54 42 54m20-4H45.408l-.007.022c.178-.626.358-1.295.54-2.022H62zm0-4H46.411a68 68 0 0 0 1.472-10.471L62 44z"
-                  />
-                  <path
-                    class="shape-fill"
-                    d="M32 30a6 6 0 0 0 0-12 6 6 0 0 0 0 12m0-10a4 4 0 1 1 0 8 4 4 0 0 1 0-8"
-                  />
-                </g>
-              </svg>
-              <h3>Launch</h3>
-              <p>
-                We test everything, make sure the site is ready, and get you
-                live with a website that helps your business grow
-              </p>
-            </div>
-          </div>
-        </div>
       </section>
-      <section id="faq" class="bg-light">
-        <div class="custom-shape-divider-top-light">
-          <svg
-            data-name="Layer 1"
-            xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 1200 120"
-            preserveAspectRatio="none"
-          >
-            <path
-              d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"
-              class="shape-fill"
-            ></path>
-          </svg>
-        </div>
-        <div class="flex_centerbox">
-          <h4 class="fs-large">Common Questions</h4>
-          <p class="center">
-            Clear answers about the process, pricing, and what to expect.
+      <section class="white__back">
+        <div class="wrapper pd__six">
+          <h2 class="primary__color">
+            Everything you need to look professional and win leads online.
+          </h2>
+          <p>
+            No bloated page builders or confusing tech jargon. I handle the
+            design, code, and launch setup so your website works as hard as you
+            do.
           </p>
         </div>
-        <div class="accordion-wrapper">
-          <details name="exclusive">
-            <summary>How long does it take?</summary>
-            <div class="details-wrapper">
-              <p>
-                Most sites are live within 7 business days after discovery is
-                complete and content is received. We'll always give you a clear
-                timeline before we start.
-              </p>
-            </div>
-          </details>
-          <details name="exclusive">
-            <summary>How are the sites built?</summary>
-            <div class="details-wrapper">
-              <p>
-                Every site is 100% hand-coded with HTML, CSS, and JavaScript.
-                That means faster load times, cleaner structure, and no
-                dependency on plugins or platforms that break.
-              </p>
-            </div>
-          </details>
-          <details name="exclusive">
-            <summary>What is on-page SEO?</summary>
-            <div class="details-wrapper">
-              <p>
-                It's the foundation that helps search engines understand your
-                business — page titles, headings, meta descriptions, and
-                structure. Without it, your site is invisible. With it, local
-                customers can actually find you.
-              </p>
-            </div>
-          </details>
-          <details name="exclusive">
-            <summary>Is hosting included?</summary>
-            <div class="details-wrapper">
-              <p>
-                Yes. Hosting and domain setup are included in every package. We
-                handle the technical setup so you don't have to think about it.
-              </p>
-            </div>
-          </details>
-          <details name="exclusive">
-            <summary>What counts as an edit?</summary>
-            <div class="details-wrapper">
-              <p>
-                Edits include text changes, image swaps, contact info updates,
-                button fixes, and minor section adjustments. New pages,
-                redesigns, and custom features are quoted separately.
-              </p>
-            </div>
-          </details>
-        </div>
-      </section>
-      <section id="contact">
-        <div class="container-md">
-          <div class="wrapper-md-flex">
-            <div class="form-container">
-              <div class="form-text-wrapper">
-                <h3 class="fw-bold tx-primary">
-                  Ready to Get the Site Your Business Deserves?
-                </h3>
-                <p>
-                  Fill out the form below and we'll get back to you within 24
-                  hours.
-                </p>
+        <div class="card__container">
+          <article class="card">
+            <div class="card__wrapper">
+              <div class="flex__col">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="40"
+                  height="40"
+                  fill="none"
+                  stroke="#2d3d8b"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.25"
+                  class="lucide lucide-palette preview-icon"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z"
+                  />
+                  <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+                  <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+                  <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+                  <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
+                </svg>
+                <h3 class="primary__color">Custom Website Design</h3>
               </div>
-              <form
-                class="form-wrapper"
-                action="#"
-                method="POST"
-                data-netlify="true"
-              >
-                <label for="name"> First name</label>
-                <input type="text" id="name" name="name" />
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" />
-                <label for="phone">Phone Number </label>
-                <input type="tel" id="phone" name="phone" />
-                <label for="msg">Message</label>
-                <textarea id="msg" name="msg" rows="2"></textarea>
-                <button class="primary-btn" type="submit">Send Message</button>
-              </form>
+              <p>
+                Clean, mobile first layouts tailored to your brand and industry.
+                I structure every page around clear navigation and prominent
+                click to call buttons so visitors know how to hire you
+                immediately.
+              </p>
             </div>
-            <picture class="cs-picture">
-              <source
-                media="(max-width: 650px)"
-                srcset="assets/Delvalogo.webp"
-              />
-              <source
-                media="(min-width: 649px)"
-                srcset="assets/delvamlogo.webp"
-              />
-              <img
-                src="assets/delvamlogo.webp"
-                alt="Delva logo"
-                loading="lazy"
-                decoding="async"
-                width="600"
-                height="600"
-                class="border-rad cs-picture"
-              />
-            </picture>
+          </article>
+          <article class="card">
+            <div class="card__wrapper">
+              <div class="flex__col">
+                <h3 class="primary__color">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="40"
+                    height="40"
+                    fill="none"
+                    stroke="#2d3d8b"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.25"
+                    class="lucide lucide-hand-heart preview-icon"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M11 14h2a2 2 0 0 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16"
+                    />
+                    <path
+                      d="m14.45 13.39 5.05-4.694C20.196 8 21 6.85 21 5.75a2.75 2.75 0 0 0-4.797-1.837.276.276 0 0 1-.406 0A2.75 2.75 0 0 0 11 5.75c0 1.2.802 2.248 1.5 2.946L16 11.95M2 15l6 6"
+                    />
+                    <path
+                      d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a1 1 0 0 0-2.75-2.91"
+                    />
+                  </svg>
+                  Hand Coded Front End Development
+                </h3>
+              </div>
+              <p>
+                Fast, lightweight websites written from scratch with semantic
+                HTML, modern CSS, and vanilla JavaScript. No slow templates,
+                bloated plugins, or monthly page builder fees.
+              </p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__wrapper">
+              <div class="flex__col">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="40"
+                  height="40"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#2D3D8B"
+                  stroke-width="1.25"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-train-high-speed preview-icon"
+                >
+                  <path d="M2 21h20" />
+                  <path d="M2 3c4 0 11 0 18 7 2 2 4 7-2 7H2" />
+                  <path d="M2 9h3a1 1 0 0 1 0 4H2" />
+                  <path d="M9 4c0 4 3 7 11 7" />
+                </svg>
+                <h3 class="primary__color">
+                  Website Redesign & Speed Overhaul
+                </h3>
+              </div>
+              <p>
+                Turn an outdated or slow DIY website into a modern, fast loading
+                experience. I rebuild your pages from the ground up so mobile
+                visitors stay on your site instead of bouncing.
+              </p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__wrapper">
+              <div class="flex__col">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="40"
+                  height="40"
+                  fill="none"
+                  stroke="#2d3d8b"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.25"
+                  class="lucide lucide-rocket preview-icon"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"
+                  />
+                  <path
+                    d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"
+                  />
+                  <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" />
+                </svg>
+                <h3 class="primary__color">Launch, Domain & Local Setup</h3>
+              </div>
+              <p>
+                Skip the technical headaches of going live. I handle hosting
+                deployment, custom domain connections, sitemaps, and Google
+                Search Console setup so your site is ready for customers from
+                day one.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="card__section surface__tinted">
+        <div class="wrapper pd__six">
+          <h2>Clean code that works as hard as you do.</h2>
+          <p>
+            Every site is built from scratch using semantic HTML, modern CSS,
+            and lightweight JavaScript.
+          </p>
+        </div>
+
+        <div class="panel">
+          <div class="container__flex">
+            <!-- Icon/Text Card 1 -->
+            <article class="text__card">
+              <div class="card__body">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="40"
+                  height="40"
+                  fill="none"
+                  stroke="#2d3d8b"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  class="lucide lucide-zap preview-icon"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z"
+                  />
+                </svg>
+                <h3 class="card__title">Built for Speed</h3>
+                <p class="card__copy">
+                  Bloated page builders slow your site down and make mobile
+                  visitors leave. Every page is hand coded with clean HTML, CSS,
+                  and lightweight JavaScript so your site loads fast on any
+                  device.
+                </p>
+                <footer class="card__footer">
+                  <div class="card_actions">
+                    <a href="#" class="card__link">Learn More</a>
+                  </div>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Icon/Text Card 2 -->
+            <article class="text__card">
+              <div class="card__body">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="40"
+                  height="40"
+                  fill="none"
+                  stroke="#2d3d8b"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.25"
+                  class="lucide lucide-map-pinned preview-icon"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 0 1-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0 1 12 0"
+                  />
+                  <path
+                    d="M4.474 15h-.197a1 1 0 0 0-.969.753l-1.097 4.35a1.5 1.5 0 0 0 1.444 1.898L20.344 22a1.5 1.5 0 0 0 1.446-1.897l-1.098-4.35a1 1 0 0 0-.969-.753h-.197"
+                  />
+                  <circle cx="12" cy="8" r="2" />
+                </svg>
+                <h3 class="card__title">Clear Conversion Paths</h3>
+                <p class="card__copy">
+                  Prominent click to call buttons, simple quote forms, and
+                  mobile first layouts turn visitors into booked jobs.
+                </p>
+                <footer class="card__footer">
+                  <div class="card_actions">
+                    <a href="#" class="card__link">Learn More</a>
+                  </div>
+                </footer>
+              </div>
+            </article>
+
+            <!-- Icon/Text Card 3 -->
+            <article class="text__card">
+              <div class="card__body">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="40"
+                  height="40"
+                  fill="none"
+                  stroke="#2d3d8b"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.25"
+                  class="lucide lucide-phone-call preview-icon"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M13 2a9 9 0 0 1 9 9M13 6a5 5 0 0 1 5 5M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"
+                  />
+                </svg>
+                <h3 class="card__title">Direct 1 on 1 Service</h3>
+                <p class="card__copy">
+                  Work directly with me from layout to launch in days, with zero
+                  agency overhead or middlemen.
+                </p>
+                <footer class="card__footer">
+                  <div class="card_actions">
+                    <a href="#" class="card__link">Learn More</a>
+                  </div>
+                </footer>
+              </div>
+            </article>
           </div>
         </div>
       </section>
-      <footer class="site-footer">
+      <section class="surface__muted">
         <div class="container">
-          <div class="footer-wrapper">
-            <div class="footer-brand">
-              <h3 class="footer-title">Delva Web Design</h3>
-              <p class="footer-text">
-                Hand-coded websites for small businesses that want a stronger
-                online presence.
+          <div class="wrapper pd__six">
+            <h2>Clear, flat rate packages with zero surprise fees</h2>
+            <p>
+              No bloated monthly platform fees or confusing agency contracts.
+              Select the package that fits your goals, see everything included
+              up front, and launch in days.
+            </p>
+          </div>
+          <div class="container__flex">
+            <article class="package__card">
+              <div class="flex__column">
+                <h3 class="card__title">Starter</h3>
+                <span>Best for solo operators gettings online fast.</span>
+                <span class="package__item">Starting At $150</span>
+              </div>
+              <hr />
+              <div class="inline__wrapper">
+                <span>1 Page | </span> <span> 2-3 Delivery | </span>
+                <span> 4 Sections | </span>
+              </div>
+              <ul class="card__list">
+                <li class="card__item">1 Page Landing Page</li>
+                <li class="card__item">
+                  Custom mobile first design & development
+                </li>
+                <li class="card__item">Social media & click to call links</li>
+                <li class="card__item">Website deployment</li>
+                <li class="card__item">1 round of revisions</li>
+                <li class="card__item">On-page SEO optimization</li>
+                <li class="card__item">
+                  Contact form with email notifications
+                </li>
+              </ul>
+              <div class="cardbtn__wrapper">
+                <a href="#" class="button primary__button">Starter</a>
+              </div>
+            </article>
+            <article class="package__card package__highlight">
+              <div class="flex__column">
+                <div class="holder">
+                  <h3 class="card__title">Service Pro</h3>
+                  <span class="highlight__label">Most Popular</span>
+                </div>
+                <span
+                  >Best for small businesses ready to get found on Google and
+                  convert more leads</span
+                >
+                <span class="package__item">Starting At $250</span>
+              </div>
+              <hr />
+              <div class="inline__wrapper">
+                <span>5 Pages | </span> <span> 7-10 Delivery | </span>
+                <span> 5-7 Sections | </span>
+              </div>
+              <ul class="card__list">
+                <li class="card__item">Everything included in Starter</li>
+                <li class="card__item">3-Page Website Setup</li>
+                <li class="card__item">Design & development</li>
+                <li class="card__item">Web hosting & domain setup</li>
+                <li class="card__item">Technical SEO + basic on-page SEO</li>
+                <li class="card__item">Contact form setup</li>
+                <li class="card__item">
+                  Google Business Profile Setup/Optimization
+                </li>
+                <li class="card__item">3 months support</li>
+              </ul>
+              <div class="cardbtn__wrapper">
+                <a href="#" class="button secondary__button">Service Pro</a>
+              </div>
+            </article>
+            <article class="package__card">
+              <div class="flex__column">
+                <h3 class="card__title">Advantage</h3>
+                <span
+                  >Best for established businesses ready to dominate local
+                  search and keep their site running smoothly</span
+                >
+                <span class="package__item">Starting At $400</span>
+              </div>
+              <hr />
+              <div class="inline__wrapper">
+                <span>1 Page | </span> <span> 2-3 Delivery | </span>
+                <span> 4 Sections | </span>
+              </div>
+              <ul class="card__list">
+                <li class="card__item">Everything included in Service Pro</li>
+                <li class="card__item">5-Page Website Setup</li>
+                <li class="card__item">Design & development</li>
+                <li class="card__item">Web hosting & domain setup</li>
+                <li class="card__item">Technical SEO + basic on-page SEO</li>
+                <li class="card__item">Contact form setup</li>
+                <li class="card__item">
+                  Google Business Profile Setup/Optimization
+                </li>
+                <li class="card__item">6 months support</li>
+              </ul>
+              <div class="cardbtn__wrapper">
+                <a href="#" class="button primary__button">Advantage</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="surface__tinted">
+        <div class="wrapper pd__six">
+          <h2>Only pay for the extras your business actually needs.</h2>
+          <p>
+            Keep your base build lean and add targeted upgrades like business
+            email, extra pages, or custom page features whenever you are ready.
+          </p>
+        </div>
+
+        <div class="container__grid">
+          <article class="card__small">
+            <div class="package__wrapper">
+              <div class="inline__flex">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="40"
+                  height="40"
+                  fill="none"
+                  stroke="#2d3d8b"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.25"
+                  class="lucide lucide-mail-send preview-icon"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M21.317 14.035a.5.5 0 0 1 .649.647l-2.75 7a.5.5 0 0 1-.928.01l-1.012-2.428a1 1 0 0 0-.54-.54l-2.427-1.008a.5.5 0 0 1 .008-.927z"
+                  />
+                  <path
+                    d="M22 10V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6.93"
+                  />
+                  <path d="m22 7-8.97 5.7a2 2 0 0 1-2.06 0L2 7" />
+                </svg>
+                <h3>Business Email Hosting Setup</h3>
+              </div>
+              <p>
+                Custom domain email configuration with DNS record setup so you
+                look professional in every inbox.
+              </p>
+            </div>
+          </article>
+          <article class="card__small">
+            <div class="package__wrapper">
+              <div class="inline__flex">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="40"
+                  height="40"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#2D3D8B"
+                  stroke-width="1.25"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-circle-check preview-icon"
+                >
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="m16 9-5.5 5.5L8 12" />
+                </svg>
+                <h3>Custom Feature Requests</h3>
+              </div>
+              <p>
+                Add interactive sections like a project photo gallery, FAQ
+                accordion, testimonial showcase, or custom quote form tailored
+                to your site.
+              </p>
+            </div>
+          </article>
+          <article class="card__small">
+            <div class="package__wrapper">
+              <div class="inline__flex">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="40"
+                  height="40"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#2D3D8B"
+                  stroke-width="1.25"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-notebook-pen preview-icon"
+                >
+                  <path
+                    d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"
+                  />
+                  <path d="M2 6h4" />
+                  <path d="M2 10h4" />
+                  <path d="M2 14h4" />
+                  <path d="M2 18h4" />
+                  <path
+                    d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"
+                  />
+                </svg>
+                <h3>Additional Pages</h3>
+              </div>
+              <p>
+                Expand any site with extra custom service or location pages at
+                $50 per page..
+              </p>
+            </div>
+          </article>
+          <article class="card__small">
+            <div class="package__wrapper">
+              <div class="inline__flex">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="40"
+                  height="40"
+                  fill="none"
+                  stroke="#2d3d8b"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.25"
+                  class="lucide lucide-headset preview-icon"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z"
+                  />
+                  <path d="M21 16v2a4 4 0 0 1-4 4h-5" />
+                </svg>
+                <h3>Contact Form with Email Notifications</h3>
+              </div>
+              <p>
+                Working inquiry or quote form connected to your business inbox
+                (included in
+                <span class="primary__color bold">Service Pro</span> and
+                <span class="primary__color bold">Advantage</span>, available as
+                an add on for Starter)
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="faq">
+        <div class="container__flex">
+          <div class="wrapper pd__six">
+            <h2 class="primary__color font__large">
+              Everything you need to know before we build.
+            </h2>
+            <p>
+              Wondering how fast your site launches, who owns the code, or how
+              updates work? Here are answers to the most common questions.
+            </p>
+            <div class="accordion-wrapper">
+              <details name="exclusive">
+                <summary>How long does it take to launch my website?</summary>
+                <div class="details-wrapper">
+                  <p>
+                    Most projects launch in days, not months. The Starter
+                    package takes 3 days, Service Pro takes 5 to 7 days, and
+                    Advantage takes 7 to 10 days once I have your business info
+                    and photos.
+                  </p>
+                </div>
+              </details>
+
+              <details name="exclusive">
+                <summary>What do you need from me to get started?</summary>
+                <div class="details-wrapper">
+                  <p>
+                    Just your business name, a list of your services, your
+                    contact details, and any photos or logos you want included.
+                    If you do not have photos yet, I can source clean, industry
+                    relevant images for your layout.
+                  </p>
+                </div>
+              </details>
+
+              <details name="exclusive">
+                <summary>
+                  What happens if I need changes after my website goes live?
+                </summary>
+                <div class="details-wrapper">
+                  <p>
+                    Service Pro includes 3 months of support and Advantage
+                    includes 6 months of support for small text, photo, or
+                    contact updates. After that, or for Starter builds, you can
+                    request updates anytime or add extra pages at $50 per page.
+                  </p>
+                </div>
+              </details>
+              <details name="exclusive">
+                <summary>Do I own my domain name and business content?</summary>
+                <div class="details-wrapper">
+                  <p>
+                    Yes. You always own 100% of your custom domain name,
+                    business copy, logos, and photos. If you ever decide to move
+                    your site or take over your files later, I provide a clean
+                    export of your code with zero lock in fees.
+                  </p>
+                </div>
+              </details>
+              <details name="exclusive">
+                <summary>
+                  Can I upgrade my package or add features later?
+                </summary>
+                <div class="details-wrapper">
+                  <p>
+                    Yes. You can start with Starter or Service Pro today and add
+                    extra pages, custom domain email setup, or interactive
+                    features like an FAQ or photo gallery whenever your business
+                    grows.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="600"
+            height="300"
+            viewBox="0 0 654.016 451.84"
+          >
+            <path
+              fill="#090814"
+              d="M642.88-.001H11.136A11.246 11.246 0 0 0 0 11.327v429.208a11.24 11.24 0 0 0 11.136 11.3H642.88a11.24 11.24 0 0 0 11.136-11.3V11.328A11.246 11.246 0 0 0 642.881 0Z"
+            />
+            <path
+              fill="#fff"
+              d="M624.21 2.243H11.803a10.82 10.82 0 0 0-10.8 10.818v409.857a10.814 10.814 0 0 0 10.8 10.8H624.21a10.814 10.814 0 0 0 10.8-10.8V13.059a10.82 10.82 0 0 0-10.794-10.818Z"
+            />
+            <path
+              fill="#ccc"
+              d="M456.727 168.792H159.86a10.477 10.477 0 0 1-10.465-10.465v-31.944a10.477 10.477 0 0 1 10.465-10.465h296.867a10.477 10.477 0 0 1 10.465 10.465v31.945a10.477 10.477 0 0 1-10.465 10.465ZM159.86 117.017a9.373 9.373 0 0 0-9.363 9.363v31.945a9.373 9.373 0 0 0 9.363 9.363h296.867a9.373 9.373 0 0 0 9.363-9.363v-31.942a9.373 9.373 0 0 0-9.363-9.366Z"
+            />
+            <path
+              fill="#e6e6e6"
+              d="M199.974 160.569a18.215 18.215 0 1 1 18.214-18.215 18.214 18.214 0 0 1-18.214 18.215M429.83 157.226H235.413a4.406 4.406 0 1 1 0-8.813H429.83a4.406 4.406 0 1 1 0 8.813M366.492 138.5H235.409a4.406 4.406 0 1 1 0-8.813h131.083a4.406 4.406 0 1 1 0 8.813"
+            />
+            <path
+              fill="#ccc"
+              d="M457.679 315.153H160.812a10.477 10.477 0 0 1-10.465-10.465v-31.944a10.477 10.477 0 0 1 10.465-10.465h296.867a10.477 10.477 0 0 1 10.465 10.465v31.945a10.477 10.477 0 0 1-10.465 10.465Zm-296.867-51.775a9.373 9.373 0 0 0-9.363 9.363v31.945a9.373 9.373 0 0 0 9.363 9.363h296.867a9.373 9.373 0 0 0 9.363-9.363v-31.942a9.373 9.373 0 0 0-9.363-9.366Z"
+            />
+            <path
+              fill="#e6e6e6"
+              d="M200.926 306.93a18.215 18.215 0 1 1 18.214-18.215 18.214 18.214 0 0 1-18.214 18.215M430.782 303.587H236.365a4.406 4.406 0 1 1 0-8.813h194.417a4.406 4.406 0 1 1 0 8.813M367.444 284.861H236.361a4.406 4.406 0 1 1 0-8.813h131.083a4.406 4.406 0 1 1 0 8.813"
+            />
+            <path
+              fill="#ccc"
+              d="M457.679 388.335H160.812a10.477 10.477 0 0 1-10.465-10.465v-31.944a10.477 10.477 0 0 1 10.465-10.465h296.867a10.477 10.477 0 0 1 10.465 10.465v31.945a10.477 10.477 0 0 1-10.465 10.465ZM160.812 336.56a9.373 9.373 0 0 0-9.363 9.363v31.945a9.373 9.373 0 0 0 9.363 9.363h296.867a9.373 9.373 0 0 0 9.363-9.363v-31.942a9.373 9.373 0 0 0-9.363-9.366Z"
+            />
+            <path
+              fill="#e6e6e6"
+              d="M200.926 380.112a18.215 18.215 0 1 1 18.214-18.215 18.214 18.214 0 0 1-18.214 18.215M430.782 376.769H236.365a4.406 4.406 0 1 1 0-8.813h194.417a4.406 4.406 0 1 1 0 8.813M367.444 358.043H236.361a4.406 4.406 0 1 1 0-8.813h131.083a4.406 4.406 0 1 1 0 8.813"
+            />
+            <path
+              fill="#2d3d8b"
+              d="M456.727 241.973H159.86a10.477 10.477 0 0 1-10.465-10.465v-31.944a10.477 10.477 0 0 1 10.465-10.465h296.867a10.477 10.477 0 0 1 10.465 10.465v31.945a10.477 10.477 0 0 1-10.465 10.465ZM159.86 190.198a9.373 9.373 0 0 0-9.363 9.363v31.945a9.373 9.373 0 0 0 9.363 9.363h296.867a9.373 9.373 0 0 0 9.363-9.363v-31.942a9.373 9.373 0 0 0-9.363-9.366Z"
+            />
+            <path
+              fill="#2d3d8b"
+              d="M200.222 233.751a18.215 18.215 0 1 1 18.214-18.215 18.214 18.214 0 0 1-18.214 18.215M429.83 230.408H235.413a4.406 4.406 0 1 1 0-8.813H429.83a4.406 4.406 0 1 1 0 8.813M366.492 211.682H235.409a4.406 4.406 0 1 1 0-8.813h131.083a4.406 4.406 0 1 1 0 8.813"
+            />
+            <path
+              fill="#fff"
+              d="M197.693 226.002a2.96 2.96 0 0 1-1.782-.591l-.032-.024-6.7-5.128a2.98 2.98 0 1 1 3.626-4.729l4.343 3.33 10.261-13.387a2.975 2.975 0 0 1 4.175-.551l-.063.093.065-.093a2.98 2.98 0 0 1 .55 4.176l-12.069 15.739a2.98 2.98 0 0 1-2.37 1.158Z"
+            />
+            <path
+              fill="#2d3d8b"
+              d="M314.733 64.593h-1.375a4.65 4.65 0 0 1-4.646-4.646v-1.154a14.2 14.2 0 0 1 1.61-7.116 37.4 37.4 0 0 1 4.511-6.056 26.7 26.7 0 0 0 3.066-3.7 6.2 6.2 0 0 0 .968-3.438c0-2.868-1.869-4.263-5.713-4.263a23.2 23.2 0 0 0-6.3.945 5.3 5.3 0 0 1-6.757-5.1v-2.337a5.2 5.2 0 0 1 3.068-4.766 30.44 30.44 0 0 1 22.478-.2 17.8 17.8 0 0 1 7.555 5.725 13.8 13.8 0 0 1 2.71 8.357 13.6 13.6 0 0 1-2.62 8.358 47.8 47.8 0 0 1-7.326 7.464 52 52 0 0 0-4.7 4.425 8.17 8.17 0 0 0-1.953 3.635 4.634 4.634 0 0 1-4.579 3.859ZM313.972 86.442h-.183a8.612 8.612 0 1 1 0-17.223h.181a8.612 8.612 0 1 1 0 17.223Z"
+            />
+          </svg>
+        </div>
+      </section>
+      <section id="contact" class="surface__tinted">
+        <div class="container__flex">
+          <div class="standard__block flex__column">
+            <div class="wrapper pd__six">
+              <h2 class="primary__color font__large">
+                Everything you need to know before we build.
+              </h2>
+              <p>
+                Wondering how fast your site launches, who owns the code, or how
+                updates work? Here are answers to the most common questions.
+              </p>
+            </div>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="600"
+              height="300"
+              viewBox="0 0 799.468 552.327"
+            >
+              <path
+                fill="#090814"
+                d="M785.854 0H13.613A13.747 13.747 0 0 0 0 13.848v524.66a13.74 13.74 0 0 0 13.613 13.819h772.241a13.74 13.74 0 0 0 13.613-13.819V13.848A13.747 13.747 0 0 0 785.856 0Z"
+              />
+              <path
+                fill="#fff"
+                d="M763.532 3.164h-748.6a13.225 13.225 0 0 0-13.2 13.223v501.007a13.22 13.22 0 0 0 13.2 13.2h748.6a13.22 13.22 0 0 0 13.2-13.2V16.388a13.224 13.224 0 0 0-13.193-13.223Z"
+              />
+              <path
+                fill="#fff"
+                d="M546.395 172.614 400.248 69.877l-147.639 101.78 145.437 61.414Z"
+              />
+              <path
+                fill="#fff"
+                d="M253.173 171.563h.105l60.359 25.774 82.585 35.262a2.66 2.66 0 0 0 2.04.01l85.2-35.348 61.842-25.658.095-.042h.105a3.685 3.685 0 0 1 3.68 3.68v159.84a3.684 3.684 0 0 1-3.68 3.68H253.173a3.685 3.685 0 0 1-3.68-3.68V175.243a3.684 3.684 0 0 1 3.68-3.68"
+              />
+              <path
+                fill="#3f3d56"
+                d="M252.911 172.609a.52.52 0 0 0 .3-.094L398.62 71.252a2.64 2.64 0 0 1 3.012.005l144.362 101.261a.526.526 0 0 0 .6-.861L402.236 70.396a3.69 3.69 0 0 0-4.217-.007L252.611 171.656a.526.526 0 0 0 .3.957Z"
+              />
+              <path
+                fill="#f2f2f2"
+                d="m537.744 176.204-137.761-102.1-138.805 109.364 131.708 78.079 71.506-16.3Z"
+              />
+              <path
+                fill="#2d3d8b"
+                d="M458.355 309.772h68.054a3.18 3.18 0 1 0 .009-6.359h-68.063a3.18 3.18 0 0 0-.009 6.359ZM501.99 296.102h24.417a3.18 3.18 0 1 0 .009-6.359H501.99a3.18 3.18 0 0 0-.009 6.359ZM398.046 233.071a4 4 0 0 0 1.508-.3l84.961-35.253V87.175a3.685 3.685 0 0 0-3.68-3.681H317.846a3.685 3.685 0 0 0-3.68 3.68V197.6l.16.068 82.169 35.09a4 4 0 0 0 1.554.313Z"
+              />
+              <path
+                fill="#3f3d56"
+                d="M396.388 233 313.9 197.773v-110.6a3.95 3.95 0 0 1 3.943-3.943h162.992a3.95 3.95 0 0 1 3.943 3.943v110.525l-85.124 35.321a4.28 4.28 0 0 1-3.266-.019m87.339-145.825a2.9 2.9 0 0 0-2.892-2.892H317.843a2.9 2.9 0 0 0-2.892 2.892v109.9l81.848 34.953a3.22 3.22 0 0 0 2.454.015l84.469-35.047Z"
+              />
+              <path
+                fill="#3f3d56"
+                d="M250.281 175.243v159.838a3.684 3.684 0 0 0 3.68 3.68h292.334a3.685 3.685 0 0 0 3.681-3.68V175.243a3.685 3.685 0 0 0-3.68-3.68h-.105l-.094.042-61.842 25.658-85.2 35.348a2.66 2.66 0 0 1-2.04-.01l-82.584-35.264-60.359-25.774h-.105a3.684 3.684 0 0 0-3.686 3.68m1.052 0a2.637 2.637 0 0 1 2.524-2.629l60.57 25.863 82.169 35.091a3.74 3.74 0 0 0 2.86.016l84.797-35.185 62.142-25.784a2.635 2.635 0 0 1 2.529 2.629v159.837a2.63 2.63 0 0 1-2.629 2.629H253.962a2.63 2.63 0 0 1-2.629-2.629Z"
+              />
+              <path
+                fill="#fff"
+                d="M332.112 124.742h57.836a4.207 4.207 0 0 0 0-8.413h-57.836a4.207 4.207 0 1 0 0 8.413M332.147 106.866h27.866a4.207 4.207 0 0 0 0-8.413h-27.866a4.207 4.207 0 0 0 0 8.413"
+              />
+              <path
+                fill="#fff"
+                d="M356.087 166.805h88.331a4.207 4.207 0 0 0 0-8.413h-88.331a4.207 4.207 0 0 0 0 8.413M356.087 186.259h88.331a4.206 4.206 0 1 0 0-8.412h-88.331a4.207 4.207 0 0 0 0 8.413Z"
+                opacity=".5"
+              />
+              <g transform="translate(-321.131 -263.836)">
+                <circle
+                  cx="39.939"
+                  cy="39.939"
+                  r="39.939"
+                  fill="#2d3d8b"
+                  transform="translate(680.926 671.884)"
+                />
+                <path
+                  fill="#fff"
+                  fill-rule="evenodd"
+                  d="M696.124 704.328a1.543 1.543 0 0 0-.45 2.9l18.361 9.226 1 20.523a1.545 1.545 0 0 0 2.838.766l24.83-38.272a1.546 1.546 0 0 0-1.541-2.369l-45.047 7.208Zm19.631 9.541-14.415-7.244 36.893-5.91-20.343 31.344-.793-16.118 10.748-7a1.237 1.237 0 1 0-1.351-2.072l-10.748 7Z"
+                />
+              </g>
+              <path
+                fill="#2d3d8b"
+                d="M235.325 408.048a39.939 39.939 0 1 0 39.937 39.939 39.94 39.94 0 0 0-39.939-39.939Zm0 11.981a11.981 11.981 0 1 1-11.981 11.981 11.98 11.98 0 0 1 11.981-11.981m0 57.68a29.1 29.1 0 0 1-23.963-12.789c.192-7.988 15.976-12.385 23.963-12.385s23.771 4.4 23.963 12.385a29.14 29.14 0 0 1-23.963 12.789"
+              />
+              <g transform="translate(-496.749 -263.836)">
+                <circle
+                  cx="39.939"
+                  cy="39.939"
+                  r="39.939"
+                  fill="#2d3d8b"
+                  transform="translate(1020.955 671.884)"
+                />
+                <g fill="#fff" transform="translate(-140.988 64.501)">
+                  <path
+                    d="M1217.335 662.653v-26.585a15.041 15.041 0 0 0-30.074-.662h3.31a11.747 11.747 0 0 1 11.721-11.287h.172a11.756 11.756 0 0 1 11.563 11.926v26.822a7.88 7.88 0 0 1-7.867 7.774h-.1a7.88 7.88 0 0 1-7.772-7.985l.018-26.406a3.964 3.964 0 1 1 7.928-.026v7.672a1.655 1.655 0 1 0 3.31 0v-7.7a7.273 7.273 0 1 0-14.545.025l-.017 26.413a11.19 11.19 0 0 0 11.041 11.313h.138a11.194 11.194 0 0 0 11.175-11.051z"
+                  />
+                  <circle
+                    cx="3.904"
+                    cy="3.904"
+                    r="3.904"
+                    transform="translate(1202.3 659.185)"
+                  />
+                </g>
+              </g>
+            </svg>
+          </div>
+          <div class="form__container">
+            <div class="form__header">
+              <h3>Let us get your website live in days, not months.</h3>
+              <p>
+                Whether you are starting from scratch or replacing a slow DIY
+                site, send over a few quick details below and I will follow up
+                with a clear plan.
               </p>
             </div>
 
-            <div class="footer-nav">
-              <h4 class="footer-heading">Quick Links</h4>
-              <ul class="footer-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="#service">Services</a></li>
-                <li><a href="#process">Process</a></li>
-                <li><a href="#faq">FAQ</a></li>
-                <li><a href="#contact">Contact</a></li>
-              </ul>
-            </div>
+            <form
+              class="form__wrapper"
+              action="#"
+              method="POST"
+              data-netlify="true"
+            >
+              <label for="modal-name">Full Name</label>
+              <input type="text" id="modal-name" name="name" required />
 
-            <div class="footer-contact">
-              <h4 class="footer-heading">Contact</h4>
-              <ul class="footer-links">
-                <li>
-                  <a href="mailto:hello@delvawebdesign.com"
-                    >hello@delvawebdesign.com</a
-                  >
-                </li>
-                <li><a href="tel:13025551234">(302) 555-1234</a></li>
-                <li>Newark, Delaware</li>
-              </ul>
-            </div>
-          </div>
+              <label for="modal-phone">Phone Number</label>
+              <input type="tel" id="modal-phone" name="phone" required />
 
-          <div class="footer-bottom">
-            <p>&copy; 2026 Delva Web Design. All rights reserved.</p>
+              <label for="modal-email">Email</label>
+              <input type="email" id="modal-email" name="email" />
+
+              <label for="modal-msg">Details &amp; Preferred Time</label>
+              <textarea id="modal-msg" name="msg" rows="2"></textarea>
+
+              <button class="button primary__button" type="submit">
+                Send Request
+              </button>
+            </form>
           </div>
         </div>
-      </footer>
+      </section>
     </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-wrapper">
+          <div class="footer-brand">
+            <h3 class="footer-title">Delva Web Design</h3>
+            <p class="footer-text">
+              Custom, hand coded websites built for small businesses. Managed hosting, clean design, and direct 1 on 1 service.
+            </p>
+          </div>
+          <div class="footer-nav">
+            <h4 class="footer-heading">Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact">
+            <h4 class="footer-heading">Contact</h4>
+            <ul class="footer-links">
+              <li><a href="mailto:hello@example.com">hello@delvawebdesign.com</a></li>
+              <li><a href="tel:+15555555555">302-443-3303</a></li>
+              <li>Newark, Delaware</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Brand Name. All rights reserved.</p>
+          <p>Custom-Made by Delva Web Design</p>
+        </div>
+      </div>
+    </footer>
+
+    <script defer src="index.js"></script>
   </body>
-  <script defer src="index.js"></script>
 </html>
