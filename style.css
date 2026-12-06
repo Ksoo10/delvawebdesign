@@ -185,6 +185,19 @@
     font: inherit;
     color: inherit;
   }
+address {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  svg,
+  a {
+    font-size: var(--fs-medium);
+    font-weight: var(--fw-bold);
+    color: var(--color-primary);
+  }
+}
+
 
   button {
     background: none;
@@ -275,7 +288,7 @@
     gap: var(--space-8);
     padding: var(--space-6);
 
-    @media (width <= 769px) {
+    @media (width <= 880px) {
       flex-direction: column;
       align-items: center;
     }
@@ -349,6 +362,13 @@
     align-items: flex-start;
     margin-inline: auto;
   }
+  .contact__wrapper {
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
 }
 
 /* ==========================================================================
@@ -371,6 +391,7 @@
     flex-wrap: wrap;
     max-width: 1400px;
     margin-inline: auto;
+    overflow: hidden;
 
     .logo-title {
       font-family: var(--ff-header);
@@ -385,6 +406,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    font-family: var(--ff-header);
     gap: var(--space-4);
     padding-block: var(--space-6);
     margin-inline: var(--space-6);
@@ -418,6 +440,7 @@
     ul.nav-links {
       display: none;
       flex-direction: column;
+      width: 100%;
     }
 
     ul.nav-links.show {
@@ -564,7 +587,7 @@
 
     .package__item {
       font-size: var(--fs-small);
-      text-emphasis: italic;
+      font-style: italic;
       color: var(--color-text-muted);
     }
     .card__title {
@@ -587,7 +610,7 @@
     }
 
     li::before {
-      font: size 1rem;
+      font-size: var(--space-2);
       font-weight: var(--fw-bold);
       content: "✓\FE0E ";
       color: var(--color-primary);
@@ -805,7 +828,7 @@
       border-bottom: 1px solid var(--color-primary);
     }
   }
- /* Contact / Booking Form */
+  /* Contact / Booking Form */
   .form__container {
     background-color: var(--color-white);
     padding: var(--space-6);
@@ -817,7 +840,7 @@
     max-width: 500px;
     text-align: start;
     margin-inline: auto;
- box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
     .form__header {
       margin-bottom: var(--space-2);
 
@@ -844,12 +867,13 @@
       color: var(--color-primary);
       font-weight: var(--fw-vbold);
       font-size: var(--fs-small);
-      margin-top: var(--space-3);
+      margin-block: var(--space-2);
     }
 
     input,
     textarea,
-    select {
+    select,
+    fieldset {
       border: 1px solid var(--color-border);
       padding-block: var(--space-2);
       margin-bottom: var(--space-2);
@@ -869,11 +893,19 @@
       }
     }
 
+    fieldset.flex__row {
+      display: flex;
+      justify-content: center;
+      place-content: space-evenly;
+      justify-content: space-evenly;
+      border: none;
+      padding: 0;
+    }
     .primary__button {
       margin-top: var(--space-4);
     }
   }
-  
+
   /* Site Footer */
   .site-footer {
     background-color: var(--color-white);
@@ -1009,6 +1041,9 @@
     gap: var(--space-2);
   }
 
+  .place__center {
+    place-items: center;
+  }
   .flex__column {
     display: flex;
     flex-direction: column;
@@ -1020,3 +1055,4 @@
     gap: var(--space-2);
   }
 }
+
