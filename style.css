@@ -89,7 +89,6 @@
     font-size: var(--fs-base);
     line-height: 1.5;
     color: var(--color-black);
-    min-height: 100svh;
     background-color: var(--color-white);
     scrollbar-gutter: stable;
   }
@@ -185,19 +184,18 @@
     font: inherit;
     color: inherit;
   }
-address {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
+  address {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
 
-  svg,
-  a {
-    font-size: var(--fs-medium);
-    font-weight: var(--fw-bold);
-    color: var(--color-primary);
+    svg,
+    a {
+      font-size: var(--fs-medium);
+      font-weight: var(--fw-bold);
+      color: var(--color-primary);
+    }
   }
-}
-
 
   button {
     background: none;
@@ -316,15 +314,26 @@ address {
     flex-flow: row nowrap;
     margin-inline: var(--space-4);
     padding: var(--space-6);
-    gap: var(--space-4);
-    width: 100%;
+    gap: var(--space-2);
     @media (width <= 769px) {
       flex-direction: column;
       gap: var(--space-4);
     }
+    @media (width <= 1200px) {
+      flex-flow: row wrap;
+    }
   }
-  @media (width => 769px) {
+
+  .package__container {
+    display: flex;
+    justify-content: center;
     flex-flow: row nowrap;
+    gap: 16px;
+    padding: var(--space-6);
+    margin-block: var(--space-2);
+    @media (width <= 1200px) {
+      flex-flow: row wrap;
+    }
   }
 
   .standard__block {
@@ -339,6 +348,8 @@ address {
     }
   }
 
+
+
   .img__wrapper {
     max-width: 600px;
     margin-inline: var(--space-4);
@@ -349,11 +360,16 @@ address {
     }
   }
   .wrapper {
-    padding: var(--space-6);
     display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
+        .flex__column {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    justify-content: center;
+}
   }
   .wrapper__start {
     padding-block: var(--space-6);
@@ -363,12 +379,11 @@ address {
     margin-inline: auto;
   }
   .contact__wrapper {
-  padding: var(--space-6);
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-6);
-}
-
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+  }
 }
 
 /* ==========================================================================
@@ -475,6 +490,16 @@ address {
       border-color 0.3s ease;
   }
 
+  .outline__button {
+    background-color: transparent;
+    color: var(--color-primary);
+    display: inline-flex;
+    gap: var(--space-2);
+    justify-content: center;
+    align-items: center;
+    font-family: var(--ff-header);
+  }
+
   .primary__button {
     background-color: var(--color-primary);
     color: var(--color-white);
@@ -497,8 +522,8 @@ address {
   }
 
   .secondary__button {
-    background-color: var(--color-secondary);
-    color: var(--color-primary);
+    background-color: var(--color-black);
+    color: var(--color-white);
     display: inline-flex;
     gap: var(--space-2);
     justify-content: center;
@@ -518,11 +543,9 @@ address {
   }
 
   .card {
-    max-width: 500px;
-    padding: var(--space-6);
     width: 100%;
     background-color: transparent;
-    margin-block: var(--space-2);
+    margin-bottom: var(--space-2);
     h3 {
       font-size: var(--fs-medium);
       font-weight: var(--fw-bold);
@@ -610,7 +633,7 @@ address {
     }
 
     li::before {
-      font-size: var(--space-2);
+      font-size: var(--fs-medium);
       font-weight: var(--fw-bold);
       content: "✓\FE0E ";
       color: var(--color-primary);
@@ -627,6 +650,9 @@ address {
       margin-block: var(--space-1);
       line-height: 1.8;
       text-wrap: nowrap;
+      @media (width <= 969px) {
+        text-wrap: nowrap;
+      }
     }
 
     .card__btnwrapper {
@@ -787,7 +813,7 @@ address {
     }
   }
 
-  .panel--md {
+  .panel__md {
     max-width: 600px;
   }
 
@@ -842,8 +868,9 @@ address {
     margin-inline: auto;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
     .form__header {
-      margin-bottom: var(--space-2);
-
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
       h3 {
         font-size: var(--fs-medium);
         font-weight: var(--fw-vbold);
@@ -1050,9 +1077,15 @@ address {
     gap: var(--space-2);
   }
 
+     .col__center {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      justify-content: center;
+    }
+
   .inline__flex {
     display: inline-flex;
     gap: var(--space-2);
   }
 }
-
