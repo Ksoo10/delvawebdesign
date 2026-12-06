@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Page description goes here." />
+    <title>Delva Web Design</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="site__navigation">
+        <div class="nav-wrapper">
+          <a href="index.html" class="logo-title">Delva Web Design</a>
+          <button
+            class="menu-toggle"
+            aria-label="Toggle Menu"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+          <ul class="nav-links">
+            <li class="menu-links"><a href="index.html">Home</a></li>
+            <li class="menu-links"><a href="contact-us">Services</a></li>
+            <li class="menu-links"><a href="#about">Contact Us</a></li>
+            <li class="menu-links"><a href="#portfolio">Portfolio</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <main class="surface">
+      <section id="contact" class="surface__tinted">
+        <div class="container__flex">
+          <div class="standard__block flex__column">
+            <div class="contact__wrapper">
+              <h2 class="primary__color font__large">
+                Let us talk about your website.
+              </h2>
+              <p>
+                Tell me a bit about your business, what you need built or fixed,
+                and your ideal timeline. You will hear directly from me within
+                one business day with honest recommendations and flat rate
+                pricing.
+              </p>
+              <aside aria-label="Contact Info" class="contact__info">
+                <address>
+                  <div class="inline__flex">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="40"
+                      height="40"
+                      fill="none"
+                      stroke="#2d3d8b"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.25"
+                      class="lucide lucide-phone-outgoing preview-icon"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="m16 8 6-6M22 8V2h-6M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"
+                      />
+                    </svg>
+                    <a href="mailto:hello@delvawebdesign.com"
+                      >hello@delvawebdesign.com</a
+                    >
+                  </div>
+                  <div class="inline__flex">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="40"
+                      height="40"
+                      fill="none"
+                      stroke="#2d3d8b"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.25"
+                      class="lucide lucide-map-pinned preview-icon"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 0 1-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0 1 12 0"
+                      />
+                      <path
+                        d="M4.474 15h-.197a1 1 0 0 0-.969.753l-1.097 4.35a1.5 1.5 0 0 0 1.444 1.898L20.344 22a1.5 1.5 0 0 0 1.446-1.897l-1.098-4.35a1 1 0 0 0-.969-.753h-.197"
+                      />
+                      <circle cx="12" cy="8" r="2" />
+                    </svg>
+                    <a href="mailto:author@example.com">Newark, Delaware</a>
+                  </div>
+                  <div class="inline__flex">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="40"
+                      height="40"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="#2D3D8B"
+                      stroke-width="1.25"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="lucide lucide-phone-log preview-icon"
+                    >
+                      <path
+                        d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"
+                      />
+                      <path d="M14.396 4.171h7.171" />
+                      <path d="M17.343 8.17h4.224" />
+                    </svg>
+                    <a href="tel:3024162103">Call Now</a>
+                  </div>
+                </address>
+              </aside>
+            </div>
+          </div>
+          <div class="form__container">
+            <div class="form__header">
+              <h3>Let us get your website live in days, not months.</h3>
+              <p>
+                Whether you are starting from scratch or replacing a slow DIY
+                site, send over a few quick details below and I will follow up
+                with a clear plan.
+              </p>
+            </div>
+
+            <form
+              class="form__wrapper"
+              action="#"
+              method="POST"
+              data-netlify="true"
+            >
+              <label for="modal-name">Full Name</label>
+              <input type="text" id="modal-name" name="name" required />
+              <label for="modal-email">Email</label>
+              <input type="email" id="modal-email" name="email" />
+              <label for="phone">Phone Number </label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+                required
+              />
+              <label for="modal-email">Package Interest</label>
+              <fieldset class="flex__row">
+                <div>
+                  <input
+                    type="radio"
+                    id="starter"
+                    name="package_interest"
+                    value="starter"
+                    checked
+                  />
+                  <label for="starter">Starter</label>
+                </div>
+
+                <div>
+                  <input
+                    type="radio"
+                    id="service_pro"
+                    name="package_interest"
+                    value="service_pro"
+                  />
+                  <label for="service_pro">Service Pro</label>
+                </div>
+
+                <div>
+                  <input
+                    type="radio"
+                    id="advantage"
+                    name="package_interest"
+                    value="advantage"
+                  />
+                  <label for="advantage">Advantage</label>
+                </div>
+              </fieldset>
+              <label for="message">Tell us your story:</label>
+              <textarea id="message" name="message">
+.
+</textarea
+              >
+
+              <button class="button primary__button" type="submit">
+                Send Request
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-wrapper">
+          <div class="footer-brand">
+            <h3 class="footer-title">Delva Web Design</h3>
+            <p class="footer-text">
+              Custom, hand coded websites built for small businesses. Managed
+              hosting, clean design, and direct 1 on 1 service.
+            </p>
+          </div>
+          <div class="footer-nav">
+            <h4 class="footer-heading">Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact">
+            <h4 class="footer-heading">Contact</h4>
+            <ul class="footer-links">
+              <li>
+                <a href="mailto:hello@example.com">hello@delvawebdesign.com</a>
+              </li>
+              <li><a href="tel:+15555555555">302-443-3303</a></li>
+              <li>Newark, Delaware</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Brand Name. All rights reserved.</p>
+          <p>Custom-Made by Delva Web Design</p>
+        </div>
+      </div>
+    </footer>
+
+    <script defer src="index.js"></script>
+  </body>
+</html>
