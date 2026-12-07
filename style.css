@@ -195,6 +195,7 @@
       font-size: var(--fs-medium);
       font-weight: var(--fw-bold);
       color: var(--color-primary);
+      font-family: var(--ff-header);
     }
   }
 
@@ -499,6 +500,10 @@
       border-color 0.3s ease;
   }
 
+   .button .primary__button .block{
+    width: 100%;
+  }
+
   .outline__button {
     background-color: transparent;
     color: var(--color-primary);
@@ -747,6 +752,7 @@
       margin-inline: var(--space-4);
       p {
         text-align: start;
+        color: var(--color-text-muted);
       }
     }
   }
