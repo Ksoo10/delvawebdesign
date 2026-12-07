@@ -561,7 +561,7 @@
     background-color: transparent;
     margin-bottom: var(--space-2);
     h3 {
-      font-size: var(--fs-medium);
+      font-size: var(--fs-base);
       font-weight: var(--fw-bold);
       padding-block: var(--space-2);
     }
