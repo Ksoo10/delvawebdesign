@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://delvawebdesign.com/sitemap.xml
